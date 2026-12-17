@@ -69,3 +69,4 @@ docs/                        design, save schema, status, simulator output
 ## Assets and licences
 
 All visuals are drawn in code at startup (`src/game/art/textures.ts`, `ClickerScene.ts`, `RestaurantScene.ts`). All audio is synthesised (`AudioSystem.ts`). No third-party art or sound is used. The UI font is Fredoka (SIL Open Font License), bundled via `@fontsource-variable/fredoka`. Phaser is MIT-licensed.
+© 2026 Ivo Keuken. Alle rechten voorbehouden.

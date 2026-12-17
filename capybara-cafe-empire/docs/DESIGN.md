@@ -95,3 +95,5 @@ All numbers live in `src/game/config/balance.ts` and `src/game/data/*`. Costs fo
 ## Daily reset policy
 
 Quests are not in this slice. When they arrive, dailies will reset at 04:00 local time (not midnight, so late-evening play isn't split across days). Rewards are recorded per quest-and-day key, so each can be claimed at most once.
+
+© 2026 Ivo Keuken. Alle rechten voorbehouden.

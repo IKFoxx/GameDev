@@ -1,3 +1,4 @@
+// © 2026 Ivo Keuken
 import Phaser from 'phaser';
 import './ui/styles.css';
 import { BALANCE } from './game/config/balance';

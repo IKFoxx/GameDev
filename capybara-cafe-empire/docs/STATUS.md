@@ -82,3 +82,5 @@ Findings to act on in the next balance pass:
 - `window.__cce` exposes the simulation for tests and debugging; it's harmless but lets players cheat from the console.
 - Setting the system clock forward can earn offline rewards early (capped at 8 h each time). Detecting this reliably needs a server.
 - Emoji are used for some UI icons, so their look depends on the OS.
+
+© 2026 Ivo Keuken. Alle rechten voorbehouden.
