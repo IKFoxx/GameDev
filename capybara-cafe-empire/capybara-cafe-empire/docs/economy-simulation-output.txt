@@ -1,0 +1,52 @@
+=== active clicker ===
+5m 0s    coins    7.75K | lifetime  163.86K | lvl 2 | ★1 | orders 47 | lost 0 | staff 3 | net/s 3.1 | click share 51%  (165 ms)
+30m 0s   coins  408.36K | lifetime    7.92M | lvl 7 | ★8 | orders 690 | lost 0 | staff 9 | net/s 54 | click share 51%  (833 ms)
+2h 0m    coins   11.97M | lifetime  221.59M | lvl 16 | ★21 | orders 3866 | lost 0 | staff 8 | net/s 512 | click share 51%  (4571 ms)
+8h 0m    coins   81.49M | lifetime    2.63B | lvl 32 | ★45 | orders 17011 | lost 0 | staff 8 | net/s 668 | click share 67%  (18802 ms)
+   first upgrade                    target 1m 0s    actual 10s  early
+   first employee                   target 5m 0s    actual 40s  early
+   automation (chef + waiter)       target 10m 0s   actual 2m 30s  early
+   café expansion (3 tables)        target 20m 0s   actual 2m 50s  early
+   multiple recipes (3)             target 45m 0s   actual 3m 10s  early
+   second location                  target 1h 30m   actual 47m 10s  ok
+   advanced automation (manager)    target 3h 0m    actual 32m 20s  early
+   prestige available               target 10h 0m   actual 6h 54m  ok
+=== idle ===
+5m 0s    coins      242 | lifetime      242 | lvl 1 | ★0 | orders 19 | lost 14 | staff 0 | net/s 0.5 | click share 37%  (17 ms)
+30m 0s   coins    1.02K | lifetime    1.24K | lvl 3 | ★0 | orders 124 | lost 93 | staff 0 | net/s 0.6 | click share 20%  (72 ms)
+2h 0m    coins    3.51K | lifetime    7.58K | lvl 5 | ★0 | orders 619 | lost 310 | staff 1 | net/s 0.9 | click share 14%  (300 ms)
+8h 0m    coins  226.49K | lifetime  938.32K | lvl 18 | ★32 | orders 10032 | lost 322 | staff 10 | net/s 42 | click share 2%  (2227 ms)
+   first upgrade                    target 1m 0s    actual 5m 0s  late
+   first employee                   target 5m 0s    actual 1h 0m  late
+   automation (chef + waiter)       target 10m 0s   actual 2h 0m  late
+   café expansion (3 tables)        target 20m 0s   actual 2h 5m  late
+   multiple recipes (3)             target 45m 0s   actual 3h 0m  late
+   second location                  target 1h 30m   actual —  NOT REACHED
+   advanced automation (manager)    target 3h 0m    actual 7h 0m  late
+   prestige available               target 10h 0m   actual —  NOT REACHED
+=== balanced ===
+5m 0s    coins    2.11K | lifetime   25.53K | lvl 2 | ★0 | orders 29 | lost 8 | staff 3 | net/s 1.3 | click share 63%  (14 ms)
+30m 0s   coins   31.95K | lifetime    1.79M | lvl 6 | ★8 | orders 583 | lost 8 | staff 9 | net/s 30 | click share 41%  (232 ms)
+2h 0m    coins       9M | lifetime   43.86M | lvl 14 | ★21 | orders 3718 | lost 8 | staff 9 | net/s 327 | click share 31%  (2216 ms)
+8h 0m    coins  125.71M | lifetime    1.02B | lvl 31 | ★44 | orders 16369 | lost 8 | staff 9 | net/s 518 | click share 39%  (9512 ms)
+   first upgrade                    target 1m 0s    actual 20s  ok
+   first employee                   target 5m 0s    actual 2m 40s  ok
+   automation (chef + waiter)       target 10m 0s   actual 4m 20s  ok
+   café expansion (3 tables)        target 20m 0s   actual 5m 20s  early
+   multiple recipes (3)             target 45m 0s   actual 5m 20s  early
+   second location                  target 1h 30m   actual 1h 0m  ok
+   advanced automation (manager)    target 3h 0m    actual 1h 18m  ok
+   prestige available               target 10h 0m   actual —  NOT REACHED
+=== optimizer ===
+5m 0s    coins    2.72K | lifetime  146.95K | lvl 2 | ★2 | orders 51 | lost 2 | staff 3 | net/s 3.9 | click share 62%  (41 ms)
+30m 0s   coins  277.24K | lifetime    6.88M | lvl 7 | ★9 | orders 724 | lost 2 | staff 9 | net/s 62 | click share 58%  (897 ms)
+2h 0m    coins   14.77M | lifetime  242.66M | lvl 15 | ★21 | orders 3836 | lost 2 | staff 8 | net/s 582 | click share 54%  (8699 ms)
+8h 0m    coins  109.83M | lifetime    2.93B | lvl 31 | ★44 | orders 16487 | lost 2 | staff 8 | net/s 517 | click share 71%  (42642 ms)
+   first upgrade                    target 1m 0s    actual 5s  early
+   first employee                   target 5m 0s    actual 1m 15s  early
+   automation (chef + waiter)       target 10m 0s   actual 2m 5s  early
+   café expansion (3 tables)        target 20m 0s   actual 2m 5s  early
+   multiple recipes (3)             target 45m 0s   actual 3m 5s  early
+   second location                  target 1h 30m   actual 45m 40s  ok
+   advanced automation (manager)    target 3h 0m    actual 31m 40s  early
+   prestige available               target 10h 0m   actual 6h 31m  ok
